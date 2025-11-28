@@ -27,12 +27,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lfrbmw/Logo-MCP.git"
+    "url": "git+https://github.com/OnePieceLwc/logo-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/lfrbmw/Logo-MCP/issues"
+    "url": "https://github.com/OnePieceLwc/logo-mcp/issues"
   },
-  "homepage": "https://github.com/lfrbmw/Logo-MCP#readme",
+  "homepage": "https://github.com/OnePieceLwc/logo-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.23.0",
     "axios": "^1.6.0",
